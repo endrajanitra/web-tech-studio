@@ -29,6 +29,6 @@ class User extends Authenticatable
     // Relasi ke lesson yang sudah selesai
     public function completedLessons()
     {
-        return $this->belongsToMany(Lesson::class, 'lesson_user');
+        return $this->belongsToMany(Lesson::class, 'lesson_user', 'user_id', 'lesson_id');
     }
 }

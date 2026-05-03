@@ -29,6 +29,6 @@ class Lesson extends Model
 
     public function completedByUsers()
     {
-        return $this->belongsToMany(User::class, 'lesson_user');
+        return $this->belongsToMany(User::class, 'lesson_user', 'lesson_id', 'user_id');
     }
 }
